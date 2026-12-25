@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- LlamaIndex retriever guide covering installation, search options, async retrieval and optional answer generation.
 - LangChain vector store and retriever examples for sync and async clients.
 - MkDocs Material documentation site for memwell: quickstart, configuration, HTTP API, Python client and how it works.
 - Deployment to GitHub Pages on every push to `main`.
