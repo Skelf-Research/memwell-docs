@@ -36,4 +36,5 @@ nav:
   - HTTP API: api.md
   - Python client: client.md
   - Use with LangChain: langchain.md
+  - Use with LlamaIndex: llamaindex.md
   - How it works: how-it-works.md
